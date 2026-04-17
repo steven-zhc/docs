@@ -1,0 +1,82 @@
+{
+  "projectType": "saas",
+  "projectName": "Nextloom",
+  "projectDescription": "AI-powered job search platform that aggregates millions of listings from 40+ ATS platforms, then automates resume tailoring, cover letters, interview prep, and follow-up emails — all tracked in one place.",
+  "theme": "almond",
+  "primaryColor": "#ea345c",
+  "lightColor": "#4e4e4e",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/job-search",
+              "features/application-tracker",
+              "features/resume-pipeline",
+              "features/cover-letters",
+              "features/interview-prep",
+              "features/follow-up-emails"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/first-application",
+              "guides/optimize-resume",
+              "guides/manage-pipeline"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "plans/overview",
+              "plans/free-vs-pro"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Job search across 40+ ATS platforms (Greenhouse, Workday, Lever, etc.) plus URL import",
+    "Visual Kanban board for tracking all applications in one place",
+    "7-step AI resume pipeline: Analyze → Input → Tailor → ATS Check → Humanize → Final Check",
+    "ATS scoring with automated retry loops until score threshold is met",
+    "Cross-model AI humanization to reduce AI-detection risk",
+    "AI-generated cover letters contextualized to the job description and your resume",
+    "Role-specific interview prep: questions, talking points, and practice prompts",
+    "AI-drafted follow-up and thank-you emails with full application context",
+    "Persistent context per application — everything linked and accessible"
+  ],
+  "publicApiSurface": [
+    "Job search (keyword, location, ATS platform filter)",
+    "Job URL import (paste any job listing URL)",
+    "Application tracker (Kanban board with status stages)",
+    "Resume import and management",
+    "Resume optimization pipeline (7-step AI workflow)",
+    "ATS score check with retry loop",
+    "Cover letter generation",
+    "Interview prep generation",
+    "Follow-up email drafting",
+    "Document export (resume, cover letter)"
+  ]
+}

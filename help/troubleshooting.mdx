@@ -1,0 +1,120 @@
+---
+title: "Nextloom Troubleshooting: Fixes for Common Problems"
+description: "Step-by-step fixes for the most common Nextloom problems — import errors, upload failures, stuck pipelines, low scores, sign-in issues, and more."
+---
+
+Most issues in Nextloom have quick fixes. Work through the relevant section below. If a step doesn't resolve your problem, the last section explains how to reach support.
+
+<AccordionGroup>
+  <Accordion title="Job URL import doesn't work or returns no results">
+    If pasting a job URL fails to import or comes back empty, try the following:
+
+    1. **Check the URL format** — make sure you're copying the full URL from the browser address bar, including `https://`. Shortened or redirected URLs may not resolve correctly.
+    2. **Confirm the job is still active** — expired or unpublished listings won't import. Open the URL in a new browser tab to verify the job page loads correctly.
+    3. **Try a supported ATS URL** — some company career pages use custom domains that wrap an underlying ATS. If the page loads but the import fails, look for a direct link to the ATS posting (for example, a Greenhouse or Workday URL) and use that instead.
+    4. **Search within Nextloom** — if you can't import by URL, use [Job search](/features/job-search) to find the same listing through Nextloom's search index.
+
+    <Note>
+      Nextloom's URL importer supports 40+ ATS platforms. Jobs posted on general job boards (such as aggregators that don't use a standard ATS) may not import reliably.
+    </Note>
+  </Accordion>
+
+  <Accordion title="Resume upload fails or doesn't parse correctly">
+    If your resume won't upload or the imported version looks garbled or incomplete:
+
+    1. **Check the file format** — Nextloom accepts PDF, DOCX, and DOC. Convert your file to PDF if it's in another format.
+    2. **Check the file size** — files larger than 10 MB may fail to upload. Compress or re-export your PDF if it's over the limit.
+    3. **Avoid scanned PDFs** — a scanned resume is an image, not selectable text. Nextloom cannot parse image-based PDFs. Export directly from your word processor or design tool instead.
+    4. **Check for complex formatting** — heavily formatted resumes with multi-column layouts, text boxes, or embedded graphics can confuse the parser. Try a simpler single-column layout and re-upload.
+    5. **Clear your browser cache** and retry the upload in a fresh tab.
+
+    If parsing looks mostly correct but some sections are missing, you can edit the parsed content directly before running the pipeline.
+  </Accordion>
+
+  <Accordion title="AI pipeline seems stuck or takes too long">
+    The resume pipeline typically completes within 30–90 seconds. If it appears stuck:
+
+    1. **Wait a full two minutes** before taking action — processing time can vary during peak hours.
+    2. **Check your internet connection** — a dropped connection can cause the pipeline to stall. Refresh the page; if the pipeline was running it will show its current status.
+    3. **Refresh and check the pipeline status** — if the page shows the pipeline as still running after two minutes, refresh. Nextloom resumes interrupted pipelines automatically in most cases.
+    4. **Retry the pipeline** — if the status shows an error, click **Retry** to rerun. On the Free plan, a retry uses one additional AI operation. On Pro, auto-retry loops handle this automatically.
+    5. **Check your AI operations balance** — if you've used all 15 free operations for the month, new pipeline runs will be blocked until the next reset. See the operations section below.
+  </Accordion>
+
+  <Accordion title="ATS score is low even after retry">
+    A persistently low ATS score usually means there's a significant gap between your resume content and the job description. Try the following:
+
+    1. **Confirm you imported the right job** — open the imported job description and verify it matches the role you're targeting.
+    2. **Review the score feedback** — Pro users see detailed score breakdowns. Look at which keywords or sections are flagging and focus edits there.
+    3. **Expand your resume content** — if your experience is sparse relative to the role requirements, the AI has limited material to work with. Add more detail to your experience bullets before rerunning the pipeline.
+    4. **Check for formatting blockers** — certain formatting elements (tables, headers/footers, columns) can lower ATS scores even after optimization. Use the plain-text export to test how your resume looks stripped of formatting.
+    5. **Upgrade to Pro for cross-model review** — Pro's cross-model ATS check catches issues that single-model runs miss. See [When to upgrade to Pro](/plans/free-vs-pro) for details.
+
+    <Tip>
+      A Match score below 60% typically means the role is a significant stretch from your current experience. Consider focusing your applications on roles where your background aligns more closely.
+    </Tip>
+  </Accordion>
+
+  <Accordion title="Cover letter or interview prep doesn't seem tailored to the job">
+    If the generated content feels generic or doesn't reference the specific role:
+
+    1. **Verify the job was imported correctly** — go to your application and check that the job description is fully populated. If it's missing or truncated, re-import the job.
+    2. **Run the resume pipeline first** — cover letters and interview prep are generated using context from your tailored resume for that role. If you generate them before running the pipeline, the output is based only on your base resume.
+    3. **Add more context to your profile** — the more detail you include in your resume and profile (skills, achievements, specific technologies), the more specific the AI output will be.
+    4. **Regenerate** — if the first generation missed the mark, use the **Regenerate** button. Each regeneration uses one AI operation but gives the model another attempt with slightly different parameters.
+
+    See [Cover letters](/features/cover-letters) and [Interview prep](/features/interview-prep) for guidance on getting the best results from each feature.
+  </Accordion>
+
+  <Accordion title="Can't sign in to my account">
+    If you're unable to sign in:
+
+    1. **Double-check your email address** — make sure there are no typos and that you're using the same email you registered with.
+    2. **Reset your password** — click **Forgot password** on the sign-in page. Check your spam folder if the reset email doesn't arrive within a few minutes.
+    3. **Try a different browser or incognito mode** — browser extensions (particularly ad blockers and password managers) can interfere with the sign-in flow.
+    4. **Clear cookies for nextloom.ai** — stale session cookies can prevent sign-in. Clear site data and try again.
+    5. **Check your email provider's spam filter** — if you're waiting for a magic link or verification email, it may have been filtered.
+
+    <Warning>
+      If you signed up with a social login (Google, GitHub, or Facebook), make sure you're clicking the same provider button — you won't have a password to reset.
+    </Warning>
+  </Accordion>
+
+  <Accordion title="AI operations ran out before the end of the month">
+    Free plan accounts receive 15 AI operations per calendar month, and they don't carry over. If you've run out:
+
+    - **Operations reset on the first of the month** — you can continue using all non-AI features (job tracking, manual editing, exports) until then.
+    - **Upgrade to Pro** for unlimited operations — your Pro access and operations activate immediately. [Upgrade to Pro](https://nextloom.ai/sign-up?interval=monthly)
+    - **Prioritize your operations** — if you're close to running out mid-month, focus remaining operations on the roles you're most excited about rather than spreading them across every application.
+
+    See [Plans overview](/plans/overview) for a full breakdown of what uses operations and what doesn't.
+  </Accordion>
+
+  <Accordion title="Documents won't export or download">
+    If clicking **Export** or **Download** does nothing, or the file is blank or corrupted:
+
+    1. **Check your browser's download settings** — some browsers block automatic downloads. Look for a blocked download notification in the browser's address bar or downloads area and allow it.
+    2. **Disable popup blockers** — if the export opens in a new tab, popup blockers can suppress it. Temporarily disable your blocker and try again.
+    3. **Try a different browser** — if the issue persists, test in Chrome or Firefox.
+    4. **Try a different export format** — if PDF export fails, try DOCX and vice versa.
+    5. **Check your disk space** — a full disk can silently prevent downloads.
+
+    If the downloaded file opens but the content looks wrong, the document may have rendering issues. Try copying the content and pasting it into a word processor as a workaround.
+  </Accordion>
+
+  <Accordion title="How to contact support">
+    You can reach support directly from within your Nextloom account:
+
+    1. Click your avatar in the top-right corner.
+    2. Select **Help** or **Contact support**.
+    3. Describe your issue — include any error messages, the steps you took, and your browser and operating system if the issue is technical.
+
+    **Pro users** receive priority support, meaning your ticket moves to the front of the queue. Response times for Pro are typically within a few hours during business hours.
+
+    Free plan users are supported through the same channel with standard response times.
+
+    <Info>
+      Before contacting support, check this troubleshooting guide and the [FAQ](/help/faq) — most common issues have a self-serve fix.
+    </Info>
+  </Accordion>
+</AccordionGroup>

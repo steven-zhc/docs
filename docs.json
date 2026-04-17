@@ -1,0 +1,71 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "Nextloom",
+  "colors": {
+    "primary": "#ea345c",
+    "light": "#4e4e4e"
+  },
+  "favicon": "https://media.brand.dev/31f89cb5-9469-4d72-a1a1-482c7cf0f393.png",
+  "logo": {
+    "light": "https://media.brand.dev/dcfc5746-53b3-4823-8c24-ed8bd4b2ed4e.png",
+    "dark": "https://media.brand.dev/dcfc5746-53b3-4823-8c24-ed8bd4b2ed4e.png"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Get Started Free",
+      "href": "https://nextloom.ai/sign-up"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "account-setup"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/job-search",
+              "features/application-tracker",
+              "features/resume-pipeline",
+              "features/cover-letters",
+              "features/interview-prep",
+              "features/follow-up-emails"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/first-application",
+              "guides/optimize-resume",
+              "guides/manage-pipeline"
+            ]
+          },
+          {
+            "group": "Plans & Billing",
+            "pages": [
+              "plans/overview",
+              "plans/free-vs-pro"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq",
+              "help/troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

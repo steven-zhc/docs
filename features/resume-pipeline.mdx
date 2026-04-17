@@ -1,0 +1,85 @@
+---
+title: "AI Resume Pipeline: Tailor Your Resume for Every Job"
+description: "Nextloom's 7-step AI pipeline analyzes, rewrites, and ATS-validates your resume for each job — with humanization and score insights built in."
+---
+
+Nextloom's resume pipeline is a structured, multi-step AI workflow — not a single one-shot prompt. Instead of generating one draft and leaving you to guess whether it works, the pipeline analyzes your resume against a specific job description, rewrites it, validates it against real ATS parsers, and automatically retries if the score falls short. You stay in control at every stage.
+
+## How the pipeline works
+
+<Steps>
+  <Step title="Analyze">
+    Nextloom reads your resume and the job description side by side. The AI identifies missing keywords, skill gaps, and areas where adding measurable results would strengthen your application. You see a summary of what was found before any changes are made.
+  </Step>
+  <Step title="Your input">
+    Review the AI's findings and decide what to keep. Confirm which skills apply to you, fill in context the AI couldn't infer, and mark any suggestions you want to skip. This step keeps you in control of what goes into your final resume.
+  </Step>
+  <Step title="Tailor">
+    The AI rewrites your resume sections using your confirmed inputs and the job description's keywords. Bullet points are restructured to emphasize relevance, and phrasing is aligned with what the role is actually asking for.
+  </Step>
+  <Step title="ATS check">
+    Your tailored resume is validated against ATS parsers for format compatibility, keyword density, and structural integrity. If the score meets the threshold, the pipeline moves forward. If it doesn't, the pipeline loops back to the Tailor step automatically and tries again — no action required from you.
+  </Step>
+  <Step title="Humanize">
+    The AI detects phrases that read as machine-generated and rewrites them to sound authentically human. On Pro, multiple AI models cross-check each other's output to catch patterns that a single model might miss, reducing the risk of AI-detection flags.
+  </Step>
+  <Step title="Final check">
+    One last ATS validation pass confirms that the humanized version still meets the scoring threshold. This ensures the humanization step didn't inadvertently remove keywords or alter formatting.
+  </Step>
+  <Step title="Download">
+    Your optimized resume is ready. Download it as a PDF or copy the content directly into your preferred format. Your tailored version is also saved to the application in your [tracker](/features/application-tracker) for future reference.
+  </Step>
+</Steps>
+
+## ATS scoring and retry loops
+
+ATS compatibility isn't binary — most ATS platforms score resumes on a range based on keyword match, formatting, and section structure. Nextloom targets a passing threshold before letting the resume move forward.
+
+If your resume doesn't clear the threshold on the first pass, the pipeline returns automatically to the Tailor step, adjusts the content, and re-validates. This loop runs until the score is met, so you don't have to manually resubmit or guess what to change.
+
+<Tip>
+  Providing detailed input during the **Your input** step — including specific tools, technologies, or metrics from your experience — gives the AI more material to work with and typically reduces the number of retry loops needed.
+</Tip>
+
+## Humanization and AI-detection protection
+
+The Humanize step scans for patterns commonly associated with AI-generated text: generic phrasing, overly uniform sentence structure, and filler language. Detected phrases are rewritten to match a more natural voice.
+
+<Note>
+  On **Pro**, humanization uses cross-model validation — multiple AI models review the output and flag phrases that any one of them identifies as AI-sounding. This approach catches a wider range of patterns than a single-model check and is the most effective way to reduce AI-detection risk.
+</Note>
+
+## Score insights
+
+After the pipeline completes, Nextloom surfaces three scores for your optimized resume:
+
+- **ATS score** — How well your resume passes ATS format and keyword checks
+- **Human score** — How naturally human your resume reads, based on AI-detection analysis
+- **Match score** — How closely your resume content aligns with the specific job description
+
+<Note>
+  ATS score is available on all plans. **Human score** and **Match score** are Pro features. See the [plans comparison](/plans/free-vs-pro) for a full breakdown.
+</Note>
+
+## Importing your resume
+
+You can import an existing resume at the start of the pipeline. Nextloom accepts PDF and common document formats. If you've already uploaded a resume to your profile during [account setup](/account-setup), it's selected automatically — you can switch to a different version before running the pipeline.
+
+## Free vs. Pro capabilities
+
+<Note>
+  The **Free plan** includes 15 AI operations per month using Nextloom's standard model. The **Pro plan** includes unlimited AI operations, premium models, cross-model humanization, and advanced score insights (Human score and Match score). Learn more on the [plans overview](/plans/overview).
+</Note>
+
+## What's next
+
+After your resume is ready, you can generate a matching cover letter or move the application forward in your tracker.
+
+<CardGroup cols={2}>
+  <Card title="Cover letters" icon="envelope" href="/features/cover-letters">
+    Generate a tailored cover letter for the same application using your resume and the job description.
+  </Card>
+  <Card title="Application tracker" icon="kanban" href="/features/application-tracker">
+    Track every application from tailored resume to offer letter on your Kanban board.
+  </Card>
+</CardGroup>

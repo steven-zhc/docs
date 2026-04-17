@@ -1,0 +1,145 @@
+---
+title: "Optimize Your Resume for ATS Scoring with Nextloom"
+description: "Learn how to use Nextloom's 7-step AI resume pipeline to tailor your resume, pass ATS scoring, and produce a polished final document."
+---
+
+Getting through Applicant Tracking Systems requires more than keyword stuffing — it takes precise alignment between your resume's language and the job description's requirements. Nextloom's resume pipeline handles that alignment automatically while keeping you in control of accuracy and tone. This guide walks through each stage so you know what the AI is doing and how to get the best results.
+
+## Before you start
+
+Make sure you have a base resume uploaded to your Nextloom account. This is the source document the pipeline draws from. It should reflect your full work history and skills — the pipeline tailors down from it, not up.
+
+<Note>
+  Your base resume is separate from any tailored version the pipeline produces. Nextloom never modifies your original — each job gets its own tailored output, linked to that application card.
+</Note>
+
+<Steps>
+  <Step title="Prepare your base resume">
+    Go to your profile and upload your resume as a PDF or Word document. If you've applied for jobs before, use the most comprehensive version you have — include all roles, skills, and accomplishments even if you wouldn't send that version directly to an employer.
+
+    **What makes a strong base resume:**
+    - Bullet points that lead with action verbs and quantified outcomes
+    - Skills listed explicitly (the pipeline matches against these)
+    - No unexplained gaps or vague role descriptions
+    - Accurate dates and titles
+
+    <Tip>
+      If your base resume is thin in certain areas, add a skills section that lists technologies, tools, and methodologies you've used — even briefly. The pipeline can surface these during tailoring.
+    </Tip>
+  </Step>
+
+  <Step title="Import the target job">
+    Add the job you're targeting to your tracker before running the pipeline. You can use the search index to find roles from 40+ ATS platforms, or paste a job URL directly to import any listing.
+
+    The pipeline needs the full job description — title, responsibilities, qualifications, and preferred skills. A complete import gives the AI more to work with during the Analyze step.
+
+    <Tip>
+      Read through the job description yourself before starting the pipeline. Mark the two or three requirements that seem most critical to the role — you'll want to confirm these are reflected accurately during the "Your Input" step.
+    </Tip>
+  </Step>
+
+  <Step title="Start the resume pipeline">
+    Open the application card and click **Run Resume Pipeline**. The pipeline runs as a sequence of seven steps, each building on the previous output.
+
+    You don't need to stay on the page — Nextloom processes in the background and notifies you when your input is needed. The only step that pauses for your review is **Your Input** (step 2).
+  </Step>
+
+  <Step title="Review suggestions in the Your Input step">
+    This is the most important step in the pipeline. Nextloom presents its analysis of the gap between your base resume and the job description, organized into suggestions:
+
+    - **Keywords to add** — Terms from the job description not currently in your resume
+    - **Bullets to strengthen** — Existing experience that could be reframed to better match requirements
+    - **Skills to surface** — Capabilities buried in your base resume worth highlighting for this role
+    - **Sections to restructure** — Ordering or grouping changes that improve relevance
+
+    For each suggestion, you can **Accept**, **Reject**, or **Edit** before the pipeline proceeds.
+
+    <Warning>
+      Only accept suggestions that reflect your actual experience. Do not add skills or accomplishments you don't have. Misrepresenting your background creates problems in interviews and undermines your candidacy.
+    </Warning>
+
+    <Tip>
+      Use the edit option to add specifics the AI doesn't know — for example, if a suggestion says "add experience with data pipelines," you can edit it to reference the exact tool or project from your history.
+    </Tip>
+  </Step>
+
+  <Step title="Understand your ATS score">
+    After the Tailor step completes, the **ATS Check** runs and produces three scores:
+
+    | Score | What it measures |
+    |---|---|
+    | **ATS Score** | How well your resume matches the job description's keywords and structure |
+    | **Match Score** | Alignment between your stated skills/experience and the role's requirements |
+    | **Human Score** | How natural and readable the resume sounds to a human reviewer |
+
+    If your ATS Score falls below the threshold, the pipeline retries automatically — re-tailoring and re-scoring until the threshold is met. You don't need to do anything during a retry loop.
+
+    <Note>
+      Pro plan users get cross-model ATS checking, which runs your resume against multiple AI models to catch inconsistencies a single model might miss. Pro also unlocks advanced score insights with per-section breakdowns and specific recommendations for improvement. See [Plans](/plans/overview) for details.
+    </Note>
+
+    **How to interpret a low score:**
+
+    - A low ATS Score usually means missing keywords. Return to the "Your Input" step analysis to see which terms were rejected or skipped.
+    - A low Match Score often means your experience level or specific qualifications don't align with what the role requires. Consider whether this is the right role for your background.
+    - A low Human Score means the tailoring pass produced language that sounds formulaic. The Humanize step addresses this directly.
+
+    <Tip>
+      A score above the threshold doesn't guarantee an interview — it means your resume is formatted and keyword-matched in a way that clears automated filters. The strength of your underlying experience still matters.
+    </Tip>
+  </Step>
+
+  <Step title="What the humanization step does">
+    Once your resume passes the ATS Check, the **Humanize** step rewrites sections that read as AI-generated. This matters because:
+
+    - Many companies now use AI-detection tools in their review process
+    - Overly templated language is a signal to human reviewers that a resume lacks authenticity
+    - Natural, specific language performs better in both automated and human review
+
+    The Humanize step preserves your keywords and structure while varying sentence patterns, adjusting vocabulary, and restoring a distinctive voice.
+
+    <Note>
+      Pro plan users benefit from cross-model humanization, which uses a secondary model to review and further refine the output of the primary humanization pass — reducing the chance of AI-detectable patterns slipping through.
+    </Note>
+
+    After humanization, the **Final Check** runs a last ATS and readability pass to confirm nothing was lost in the rewrite.
+  </Step>
+
+  <Step title="Download and use your final resume">
+    When the pipeline completes, the tailored resume is saved to your application card. To use it:
+
+    1. Open the application card and click **View Resume**.
+    2. Review the final version one more time — confirm names, dates, and any custom edits survived the pipeline intact.
+    3. Click **Download** to export as a PDF.
+    4. Submit the PDF through the company's ATS.
+
+    <Tip>
+      Submit as a PDF unless the application explicitly requires a Word document. PDFs preserve formatting across operating systems and ATS platforms, which prevents parsing errors that lower your effective score.
+    </Tip>
+
+    <Note>
+      Each tailored resume is version-controlled and linked to its application card. If you re-run the pipeline for the same job — for example after updating your base resume — the new version is saved separately so you don't lose your original output.
+    </Note>
+  </Step>
+</Steps>
+
+## When to retry manually
+
+The automated retry loop handles most threshold failures. Trigger a manual re-run if:
+
+- You update your base resume with new experience after the first pipeline run
+- You edited the "Your Input" suggestions and want to re-score with new inputs
+- You want to compare the output of a more conservative vs. more aggressive tailoring pass
+
+To re-run, open the application card and click **Re-run Pipeline**. You'll go through the "Your Input" step again with fresh suggestions.
+
+## Related guides
+
+<CardGroup cols={2}>
+  <Card title="Submit your first application" icon="send" href="/guides/first-application">
+    End-to-end walkthrough from job search to Applied status.
+  </Card>
+  <Card title="Resume pipeline reference" icon="cpu" href="/features/resume-pipeline">
+    Full technical reference for each pipeline step.
+  </Card>
+</CardGroup>
